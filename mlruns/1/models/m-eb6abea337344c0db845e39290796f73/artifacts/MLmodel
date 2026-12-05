@@ -1,0 +1,43 @@
+artifact_path: /content/Hospital_Waiting_Time_MLOps/mlruns/1/models/m-eb6abea337344c0db845e39290796f73/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.18
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.6.1
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+is_signature_from_type_hint: false
+mlflow_version: 3.18.0
+model_id: m-eb6abea337344c0db845e39290796f73
+model_size_bytes: 12301606
+model_uuid: m-eb6abea337344c0db845e39290796f73
+prompts: null
+run_id: 7791ef9c798b4cde93c2372899b74468
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "long", "name": "Patients_In_Queue", "required": true}, {"type":
+    "long", "name": "Doctors_Available", "required": true}, {"type": "long", "name":
+    "Nurses_Available", "required": true}, {"type": "double", "name": "Arrival_Rate",
+    "required": true}, {"type": "long", "name": "Patients_In_Service", "required":
+    true}, {"type": "double", "name": "Average_Consultation_Time", "required": true},
+    {"type": "long", "name": "Emergency_Patients", "required": true}, {"type": "long",
+    "name": "Outbreak_Level", "required": true}, {"type": "double", "name": "Doctor_Load",
+    "required": true}, {"type": "double", "name": "Queue_Congestion", "required":
+    true}, {"type": "long", "name": "Staff_Availability", "required": true}]'
+  outputs: '[{"type": "tensor", "tensor-spec": {"dtype": "float64", "shape": [-1]}}]'
+  params: null
+type_hint_from_example: false
+utc_time_created: '2026-12-05 04:40:59.178963'

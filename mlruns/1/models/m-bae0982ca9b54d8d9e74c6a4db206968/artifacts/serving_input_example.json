@@ -1,0 +1,58 @@
+{
+  "dataframe_split": {
+    "columns": [
+      "Patients_In_Queue",
+      "Doctors_Available",
+      "Nurses_Available",
+      "Arrival_Rate",
+      "Patients_In_Service",
+      "Average_Consultation_Time",
+      "Emergency_Patients",
+      "Outbreak_Level",
+      "Doctor_Load",
+      "Queue_Congestion",
+      "Staff_Availability"
+    ],
+    "data": [
+      [
+        4,
+        5,
+        9,
+        6.06392308273522,
+        2,
+        14.374034336012384,
+        2,
+        0,
+        0.8,
+        10.06392308273522,
+        14
+      ],
+      [
+        15,
+        6,
+        3,
+        4.356917460649997,
+        10,
+        17.558447491714116,
+        1,
+        0,
+        2.5,
+        19.35691746065,
+        9
+      ],
+      [
+        13,
+        5,
+        9,
+        4.0454459316946325,
+        10,
+        8.117250169030203,
+        0,
+        0,
+        2.6,
+        17.045445931694633,
+        14
+      ]
+    ]
+  }
+}
