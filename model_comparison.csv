@@ -1,0 +1,7 @@
+Model,Dataset,MAE,RMSE,R2
+V1 Baseline,Routine,4.08,4.96,0.846
+V1 Baseline,Outbreak,46.92,51.98,-4.441
+V1 Baseline,Overall,18.36,30.28,0.423
+V2 Improved,Routine,3.82,4.65,0.865
+V2 Improved,Outbreak,7.26,9.75,0.809
+V2 Improved,Overall,4.96,6.79,0.971
